@@ -1,0 +1,23 @@
+brand,model,avg_price_usd,avg_rating,review_count,avg_sentiment_score,positive_pct,avg_battery,avg_camera,avg_performance,avg_design,avg_display,avg_helpful_votes,verified_pct,top_country,value_index,engagement_score,brand_encoded,country_encoded,cluster_id,segment_name
+Apple,iPhone 13,1107.19,3.15,1767,0.37,56.25,2.75,2.75,2.77,2.77,2.71,3.74,79.51,UK,0.7825,4.7117,0,5,2,Upper-Mid Tier
+Apple,iPhone 14,1099.21,3.18,1788,0.36,55.87,2.74,2.78,2.72,2.77,2.76,3.69,81.54,USA,0.7961,4.7575,0,6,2,Upper-Mid Tier
+Apple,iPhone 15 Pro,1103.54,3.08,1793,0.3,52.65,2.68,2.71,2.66,2.68,2.69,3.57,78.53,UAE,0.7485,4.614,0,4,0,Premium / Flagship Tier
+Apple,iPhone SE,1103.58,3.1,1796,0.33,53.51,2.73,2.7,2.73,2.69,2.74,3.58,79.62,Brazil,0.7627,4.6415,0,0,2,Upper-Mid Tier
+Google,Pixel 6,808.08,3.11,2379,0.36,55.23,2.71,2.71,2.69,2.71,2.72,3.69,80.03,Canada,1.0424,4.8394,1,1,1,Mid-Range Tier
+Google,Pixel 7a,807.31,3.12,2468,0.35,54.42,2.72,2.73,2.73,2.72,2.75,3.62,79.82,USA,1.0544,4.8737,1,6,2,Upper-Mid Tier
+Google,Pixel 8,799.29,3.12,2387,0.34,54.17,2.73,2.72,2.69,2.74,2.74,3.6,82.07,India,1.0642,4.8579,1,3,2,Upper-Mid Tier
+Motorola,Edge 50,508.6,3.09,2315,0.33,53.05,2.67,2.7,2.7,2.69,2.71,3.63,80.3,Canada,1.6361,4.7838,2,1,1,Mid-Range Tier
+Motorola,Moto G Power,503.99,3.12,2351,0.36,54.87,2.72,2.71,2.72,2.72,2.72,3.65,81.79,Brazil,1.6818,4.848,2,0,1,Mid-Range Tier
+Motorola,Razr 40,506.17,3.1,2395,0.31,52.53,2.71,2.68,2.73,2.72,2.72,3.63,79.92,USA,1.6651,4.8307,2,6,1,Mid-Range Tier
+OnePlus,OnePlus 11R,673.0,3.11,2433,0.33,54.21,2.7,2.71,2.71,2.7,2.72,3.65,79.7,Germany,1.2528,4.8534,3,2,1,Mid-Range Tier
+OnePlus,OnePlus 12,670.67,3.13,2323,0.34,54.67,2.73,2.75,2.72,2.72,2.71,3.7,78.3,Brazil,1.2711,4.8502,3,0,2,Upper-Mid Tier
+OnePlus,OnePlus Nord 3,674.58,3.14,2380,0.36,55.84,2.73,2.73,2.74,2.68,2.74,3.66,80.29,UAE,1.2666,4.8775,3,4,2,Upper-Mid Tier
+Realme,Realme 12 Pro,394.3,3.14,3535,0.36,55.73,2.72,2.71,2.76,2.73,2.76,3.72,79.83,USA,2.1815,5.1322,4,6,3,Budget Tier
+Realme,Realme Narzo 70,392.52,3.12,3597,0.33,54.16,2.74,2.73,2.75,2.71,2.73,3.61,80.21,UAE,2.1717,5.11,4,4,3,Budget Tier
+Samsung,Galaxy A55,904.4,3.09,1788,0.32,54.19,2.72,2.68,2.66,2.69,2.65,3.66,80.7,Germany,0.9156,4.6268,5,2,0,Premium / Flagship Tier
+Samsung,Galaxy Note 20,899.91,3.14,1789,0.35,54.84,2.74,2.73,2.76,2.75,2.73,3.68,80.38,India,0.9573,4.71,5,3,2,Upper-Mid Tier
+Samsung,Galaxy S24,894.55,3.07,1761,0.33,53.04,2.68,2.66,2.65,2.68,2.67,3.6,79.27,Brazil,0.916,4.5915,5,0,0,Premium / Flagship Tier
+Samsung,Galaxy Z Flip,898.72,3.13,1714,0.35,54.9,2.73,2.74,2.75,2.69,2.74,3.64,79.81,Canada,0.9503,4.6595,5,1,2,Upper-Mid Tier
+Xiaomi,Mi 13 Pro,448.88,3.09,2445,0.34,54.52,2.7,2.7,2.67,2.67,2.71,3.66,79.8,UK,1.8537,4.8275,6,5,1,Mid-Range Tier
+Xiaomi,Poco X6,450.01,3.12,2326,0.32,53.31,2.71,2.73,2.76,2.76,2.72,3.55,80.27,Germany,1.8959,4.836,6,2,1,Mid-Range Tier
+Xiaomi,Redmi Note 13,449.58,3.11,2470,0.34,54.49,2.72,2.72,2.72,2.71,2.7,3.63,81.01,USA,1.8796,4.8652,6,6,1,Mid-Range Tier
